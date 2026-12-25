@@ -1,8 +1,6 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="fig/logo-dark.png">
-    <img src="fig/logo.png" width="100%" alt="LoopedSpec-Bench | The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers">
-  </picture>
+  <a href="fig/logo.png#gh-light-mode-only"><img src="fig/logo.png" width="100%" alt="LoopedSpec-Bench | The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers"></a>
+  <a href="fig/logo-dark.png#gh-dark-mode-only"><img src="fig/logo-dark.png" width="100%" alt="LoopedSpec-Bench | The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers"></a>
   <br>
   <a href="https://github.com/sunshy-1/LoopedSpec-Bench/releases"><img src="fig/badges/version.svg" alt="version"/></a>
   <a href="LICENSE"><img src="fig/badges/license.svg" alt="license"/></a>

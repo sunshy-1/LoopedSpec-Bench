@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.safetensors binary
+*.pt binary
+*.py text eol=lf
+*.cu text eol=lf
+*.cpp text eol=lf
+*.sh text eol=lf
+*.png binary

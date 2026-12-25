@@ -1,0 +1,967 @@
+{
+  "LoopSpec/ouro14/0/single": {
+    "base": null,
+    "remove": [],
+    "files": {
+      "sglang_recurrent/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/__init__.py",
+      "sglang_recurrent/integrations/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/integrations/__init__.py",
+      "sglang_recurrent/integrations/flashinfer.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/integrations/huggingface.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/integrations/huggingface.py",
+      "sglang_recurrent/integrations/sglang.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/integrations/sglang.py",
+      "sglang_recurrent/loopspec/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/__init__.py",
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/branching/__init__.py",
+      "sglang_recurrent/loopspec/branching/decode_slots.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/branching/decode_slots.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/decisions.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/decisions.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/graph_ops.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/graph_ops.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/pipeline.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/pipeline.py",
+      "sglang_recurrent/loopspec/request.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/loopspec/sampling/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/sampling/__init__.py",
+      "sglang_recurrent/loopspec/sampling/distributions.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/sampling/distributions.py",
+      "sglang_recurrent/loopspec/sampling/policy.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/sampling/policy.py",
+      "sglang_recurrent/loopspec/sampling/rejection.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/sampling/rejection.py",
+      "sglang_recurrent/loopspec/sampling/sampler.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/loopspec/sampling/sampler.py",
+      "sglang_recurrent/modeling/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/__init__.py",
+      "sglang_recurrent/modeling/components.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/components.py",
+      "sglang_recurrent/modeling/contracts.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/contracts.py",
+      "sglang_recurrent/modeling/ouro.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/ouro.py",
+      "sglang_recurrent/modeling/raven.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/raven.py",
+      "sglang_recurrent/modeling/serving.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/modeling/serving.py",
+      "sglang_recurrent/server/__init__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/__init__.py",
+      "sglang_recurrent/server/__main__.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/__main__.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/baseline_scheduler.py",
+      "sglang_recurrent/server/cli.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/cli.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/loopspec_runner.py",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/loopspec_scheduler.py",
+      "sglang_recurrent/server/metrics.py": "LoopSpec-ouro14-greedy-single/sglang_recurrent/server/metrics.py"
+    }
+  },
+  "LoopSpec/ouro14/0/batch": {
+    "base": "LoopSpec/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/branching/manager.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/request.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "LoopSpec/ouro14/1/single": {
+    "base": "LoopSpec/ouro14/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "LoopSpec/ouro14/1/batch": {
+    "base": "LoopSpec/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopSpec/inkling/0/single": {
+    "base": "LoopSpec/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/sglang.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/integrations/sglang.py",
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/modeling/contracts.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/contracts.py",
+      "sglang_recurrent/modeling/inkling_cache.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_cache.py",
+      "sglang_recurrent/modeling/inkling_copyloop.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_copyloop.py",
+      "sglang_recurrent/modeling/inkling_fa4.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_fa4.py",
+      "sglang_recurrent/modeling/inkling_ipc.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_ipc.py",
+      "sglang_recurrent/modeling/inkling_model.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_model.py",
+      "sglang_recurrent/server/cli.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/server/cli.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/server/loopspec_runner.py",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "LoopSpec/inkling/0/batch": {
+    "base": "LoopSpec/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/branching/manager.py": "LoopSpec-inkling-greedy-batch/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-inkling-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/request.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-inkling-greedy-batch/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "LoopSpec/inkling/0/role": {
+    "base": "LoopSpec/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/server/cb_multi.py"
+    }
+  },
+  "LoopSpec/inkling/0/wide": {
+    "base": "LoopSpec/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-greedy-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopSpec/inkling/1/single": {
+    "base": "LoopSpec/inkling/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "LoopSpec/inkling/1/batch": {
+    "base": "LoopSpec/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopSpec/inkling/1/role": {
+    "base": "LoopSpec/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-sampling-role/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopSpec/inkling/1/wide": {
+    "base": "LoopSpec/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopSpec-inkling-sampling-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/ouro14/0/single": {
+    "base": "LoopSpec/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/chain_pipeline.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/chain_pipeline.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/graph_ops.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/graph_ops.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/loopspec/metadata.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/pipeline.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/pipeline.py",
+      "sglang_recurrent/loopspec/request.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/loopspec/wavefront.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/loopspec/wavefront.py",
+      "sglang_recurrent/modeling/components.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/modeling/components.py",
+      "sglang_recurrent/modeling/serving.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/modeling/serving.py",
+      "sglang_recurrent/server/cli.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/server/cli.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/server/loopspec_runner.py",
+      "sglang_recurrent/server/metrics.py": "CopyLoop-ouro14-greedy-single/sglang_recurrent/server/metrics.py"
+    }
+  },
+  "CopyLoop/ouro14/0/batch": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/request.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "CopyLoop/ouro14/1/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "CopyLoop/ouro14/1/batch": {
+    "base": "CopyLoop/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro14-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/ouro26/0/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/server/loopspec_runner.py"
+    }
+  },
+  "CopyLoop/ouro26/0/batch": {
+    "base": "CopyLoop/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/ouro26/1/single": {
+    "base": "CopyLoop/ouro26/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "CopyLoop/ouro26/1/batch": {
+    "base": "CopyLoop/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/inkling/0/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/sglang.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/integrations/sglang.py",
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-inkling-greedy-single/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/metadata.py": "CopyLoop-inkling-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/modeling/contracts.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/contracts.py",
+      "sglang_recurrent/modeling/inkling_cache.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_cache.py",
+      "sglang_recurrent/modeling/inkling_copyloop.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_copyloop.py",
+      "sglang_recurrent/modeling/inkling_fa4.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_fa4.py",
+      "sglang_recurrent/modeling/inkling_ipc.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_ipc.py",
+      "sglang_recurrent/modeling/inkling_model.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/modeling/inkling_model.py",
+      "sglang_recurrent/server/cli.py": "CopyLoop-inkling-greedy-single/sglang_recurrent/server/cli.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-greedy-single/sglang_recurrent/server/loopspec_runner.py",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-inkling-greedy-single/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "CopyLoop/inkling/0/batch": {
+    "base": "CopyLoop/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-inkling-greedy-batch/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/request.py": "CopyLoop-ouro14-greedy-batch/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in",
+      "sglang_recurrent/server/loopspec_scheduler.py": "LoopSpec-inkling-greedy-batch/sglang_recurrent/server/loopspec_scheduler.py"
+    }
+  },
+  "CopyLoop/inkling/0/role": {
+    "base": "CopyLoop/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-inkling-greedy-role/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-role/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/server/cb_multi.py"
+    }
+  },
+  "CopyLoop/inkling/0/wide": {
+    "base": "CopyLoop/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/inkling/1/single": {
+    "base": "CopyLoop/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "CopyLoop/inkling/1/batch": {
+    "base": "CopyLoop/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/inkling/1/role": {
+    "base": "CopyLoop/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "CopyLoop-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-sampling-role/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "CopyLoop/inkling/1/wide": {
+    "base": "CopyLoop/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "PLD/ouro14/0/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/ouro14/0/batch": {
+    "base": "CopyLoop/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/ouro14/1/single": {
+    "base": "PLD/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "PLD/ouro14/1/batch": {
+    "base": "CopyLoop/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/ouro26/0/single": {
+    "base": "CopyLoop/ouro26/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/ouro26/0/batch": {
+    "base": "CopyLoop/ouro26/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/ouro26/1/single": {
+    "base": "PLD/ouro26/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "PLD/ouro26/1/batch": {
+    "base": "CopyLoop/ouro26/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-ouro14-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/0/single": {
+    "base": "CopyLoop/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-inkling-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/0/batch": {
+    "base": "CopyLoop/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-inkling-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/0/role": {
+    "base": "CopyLoop/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-inkling-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/0/wide": {
+    "base": "PLD/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "PLD/inkling/1/single": {
+    "base": "PLD/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "PLD/inkling/1/batch": {
+    "base": "CopyLoop/inkling/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-inkling-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/1/role": {
+    "base": "CopyLoop/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "PLD-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "PLD-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/server/cli.py": "PLD-inkling-greedy-single/sglang_recurrent/server/cli.py"
+    }
+  },
+  "PLD/inkling/1/wide": {
+    "base": "PLD/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "WaveFront/ouro14/0/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/ouro14/0/batch": {
+    "base": "CopyLoop/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/ouro14/1/single": {
+    "base": "CopyLoop/ouro14/1/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/ouro14/1/batch": {
+    "base": "CopyLoop/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/ouro26/0/single": {
+    "base": "CopyLoop/ouro26/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/ouro26/0/batch": {
+    "base": "CopyLoop/ouro26/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/ouro26/1/single": {
+    "base": "CopyLoop/ouro26/1/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/ouro26/1/batch": {
+    "base": "CopyLoop/ouro26/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/0/single": {
+    "base": "CopyLoop/inkling/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/inkling/0/batch": {
+    "base": "CopyLoop/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/0/role": {
+    "base": "CopyLoop/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/0/wide": {
+    "base": "CopyLoop/inkling/0/wide",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/1/single": {
+    "base": "CopyLoop/inkling/1/single",
+    "remove": [],
+    "files": {}
+  },
+  "WaveFront/inkling/1/batch": {
+    "base": "CopyLoop/inkling/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/1/role": {
+    "base": "CopyLoop/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "WaveFront/inkling/1/wide": {
+    "base": "CopyLoop/inkling/1/wide",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cb_policy.py": "WaveFront-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py"
+    }
+  },
+  "LoopFill/ouro14/0/single": {
+    "base": "CopyLoop/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/tree_ops.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/tree_ops.py"
+    }
+  },
+  "LoopFill/ouro14/0/batch": {
+    "base": "CopyLoop/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopFill-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-ouro14-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/tree_ops.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/tree_ops.py"
+    }
+  },
+  "LoopFill/ouro14/1/single": {
+    "base": "LoopFill/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "LoopFill/ouro14/1/batch": {
+    "base": "CopyLoop/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopFill-ouro14-sampling-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-ouro14-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/tree_ops.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/tree_ops.py"
+    }
+  },
+  "LoopFill/ouro26/0/single": {
+    "base": "LoopFill/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/server/loopspec_runner.py"
+    }
+  },
+  "LoopFill/ouro26/0/batch": {
+    "base": "LoopFill/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopFill/ouro26/1/single": {
+    "base": "LoopFill/ouro26/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "LoopFill/ouro26/1/batch": {
+    "base": "LoopFill/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/integrations/flashinfer.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/integrations/flashinfer.py",
+      "sglang_recurrent/loopspec/buckets.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/buckets.py",
+      "sglang_recurrent/loopspec/lookup_chain.py": "CopyLoop-ouro26-greedy-single/sglang_recurrent/loopspec/lookup_chain.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-ouro26-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopFill/inkling/0/single": {
+    "base": "CopyLoop/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopFill-inkling-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/tree_ops.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/tree_ops.py",
+      "sglang_recurrent/modeling/inkling_copyloop.py": "LoopFill-inkling-greedy-single/sglang_recurrent/modeling/inkling_copyloop.py"
+    }
+  },
+  "LoopFill/inkling/0/batch": {
+    "base": "CopyLoop/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "PLD-ouro14-greedy-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopFill-ouro14-greedy-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopFill-inkling-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/tree_ops.py": "LoopFill-ouro14-greedy-single/sglang_recurrent/loopspec/tree_ops.py",
+      "sglang_recurrent/modeling/inkling_copyloop.py": "LoopFill-inkling-greedy-single/sglang_recurrent/modeling/inkling_copyloop.py"
+    }
+  },
+  "LoopFill/inkling/0/role": {
+    "base": "LoopFill/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-inkling-greedy-role/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-role/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/server/cb_multi.py"
+    }
+  },
+  "LoopFill/inkling/0/wide": {
+    "base": "LoopFill/inkling/0/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-greedy-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopFill/inkling/1/single": {
+    "base": "LoopFill/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py"
+    }
+  },
+  "LoopFill/inkling/1/batch": {
+    "base": "LoopFill/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/baseline_drafts.py": "LoopFill-ouro14-sampling-single/sglang_recurrent/loopspec/baseline_drafts.py",
+      "sglang_recurrent/loopspec/cb_policy.py": "LoopFill-ouro14-sampling-batch/sglang_recurrent/loopspec/cb_policy.py",
+      "sglang_recurrent/loopspec/executor.py": "LoopFill-ouro14-sampling-batch/sglang_recurrent/loopspec/executor.py",
+      "sglang_recurrent/loopspec/position.py": "CopyLoop-ouro14-sampling-single/sglang_recurrent/loopspec/position.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-ouro14-sampling-batch/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopFill/inkling/1/role": {
+    "base": "LoopFill/inkling/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/batch_pool.py": "LoopSpec-inkling-greedy-role/sglang_recurrent/loopspec/batch_pool.py",
+      "sglang_recurrent/loopspec/branching/manager.py": "CopyLoop-inkling-greedy-role/sglang_recurrent/loopspec/branching/manager.py",
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-role/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/cb_multi.py": "LoopSpec-inkling-sampling-role/sglang_recurrent/server/cb_multi.py"
+    }
+  },
+  "LoopFill/inkling/1/wide": {
+    "base": "LoopFill/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopFill-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "CopyLoop-inkling-sampling-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "DFlash/ouro14/0/single": {
+    "base": "LoopSpec/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/modeling/serving.py": "DFlash-ouro14-greedy-single/sglang_recurrent/modeling/serving.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "DFlash-ouro14-greedy-single/sglang_recurrent/server/baseline_scheduler.py",
+      "sglang_recurrent/server/cli.py": "DFlash-ouro14-greedy-single/sglang_recurrent/server/cli.py",
+      "sglang_recurrent/server/ouro_dflash.py": "DFlash-ouro14-greedy-single/sglang_recurrent/server/ouro_dflash.py"
+    }
+  },
+  "DFlash/ouro14/0/batch": {
+    "base": "DFlash/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/server/baseline_scheduler.py": "DFlash-ouro14-greedy-batch/sglang_recurrent/server/baseline_scheduler.py"
+    }
+  },
+  "DFlash/inkling/0/single": {
+    "base": "LoopSpec/inkling/0/single",
+    "remove": [],
+    "files": {
+      "native.py": "DFlash-inkling-greedy-single/native.py"
+    }
+  },
+  "DFlash/inkling/0/batch": {
+    "base": "DFlash/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/server/baseline_scheduler.py": "DFlash-inkling-greedy-batch/sglang_recurrent/server/baseline_scheduler.py"
+    }
+  },
+  "DFlash/inkling/0/four": {
+    "base": "DFlash/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/server/baseline_scheduler.py": "DFlash-inkling-greedy-four/sglang_recurrent/server/baseline_scheduler.py"
+    }
+  },
+  "DSpark/ouro14/0/single": {
+    "base": "DFlash/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "native.py": "DFlash-inkling-greedy-single/native.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "DSpark-ouro14-greedy-single/sglang_recurrent/server/baseline_scheduler.py"
+    }
+  },
+  "DSpark/ouro14/0/batch": {
+    "base": "DSpark/ouro14/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "DSpark/inkling/0/single": {
+    "base": "DFlash/inkling/0/batch",
+    "remove": [],
+    "files": {}
+  },
+  "DSpark/inkling/0/batch": {
+    "base": "DFlash/inkling/0/batch",
+    "remove": [],
+    "files": {}
+  },
+  "AR/ouro14/0/single": {
+    "base": "DFlash/ouro14/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "AR/ouro14/0/batch": {
+    "base": "DFlash/ouro14/0/batch",
+    "remove": [],
+    "files": {}
+  },
+  "AR/inkling/0/single": {
+    "base": "DFlash/inkling/0/single",
+    "remove": [],
+    "files": {}
+  },
+  "AR/inkling/0/batch": {
+    "base": "DFlash/inkling/0/four",
+    "remove": [],
+    "files": {}
+  },
+  "DDTree/ouro14/0/single": {
+    "base": "DFlash/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "ddtree_device.py": "DDTree-ouro14-greedy-single/ddtree_device.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "DDTree-ouro14-greedy-single/sglang_recurrent/server/baseline_scheduler.py",
+      "sglang_recurrent/server/ddtree_hooks.py": "DDTree-ouro14-greedy-single/sglang_recurrent/server/ddtree_hooks.py",
+      "tree.cu": "DDTree-ouro14-greedy-single/tree.cu"
+    }
+  },
+  "DDTree/ouro14/0/batch": {
+    "base": "DDTree/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "dd_batch.py": "DDTree-ouro14-greedy-batch/dd_batch.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "DDTree-ouro14-greedy-batch/sglang_recurrent/server/baseline_scheduler.py",
+      "sglang_recurrent/server/ddtree_hooks.py": "DDTree-ouro14-greedy-batch/sglang_recurrent/server/ddtree_hooks.py",
+      "tree.cu": "DDTree-ouro14-greedy-batch/tree.cu"
+    }
+  },
+  "DDTree/ouro14/1/single": {
+    "base": "DDTree/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/server/ddtree_hooks.py": "DDTree-ouro14-sampling-single/sglang_recurrent/server/ddtree_hooks.py"
+    }
+  },
+  "DDTree/ouro14/1/batch": {
+    "base": "DDTree/ouro14/0/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/server/ddtree_hooks.py": "DDTree-ouro14-sampling-batch/sglang_recurrent/server/ddtree_hooks.py"
+    }
+  },
+  "DDTree/inkling/0/single": {
+    "base": "DFlash/inkling/0/single",
+    "remove": [],
+    "files": {
+      "ddtree_device.py": "DDTree-ouro14-greedy-single/ddtree_device.py",
+      "inkling_ddtree_runtime.py": "DDTree-inkling-greedy-single/inkling_ddtree_runtime.py",
+      "patched/dflash_worker_v2.py": "DDTree-inkling-greedy-single/patched/dflash_worker_v2.py",
+      "patched/flashattention_backend.py": "DDTree-inkling-greedy-single/patched/flashattention_backend.py",
+      "patched/inkling2_attn_prologue.py": "DDTree-inkling-greedy-single/patched/inkling2_attn_prologue.py",
+      "patched/inkling2_sconv.py": "DDTree-inkling-greedy-single/patched/inkling2_sconv.py",
+      "tree.cu": "DDTree-ouro14-greedy-single/tree.cu"
+    }
+  },
+  "DDTree/inkling/0/batch": {
+    "base": "DFlash/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "dd_batch.py": "DDTree-ouro14-greedy-batch/dd_batch.py",
+      "ddtree_device.py": "DDTree-ouro14-greedy-single/ddtree_device.py",
+      "inkling_ddtree_runtime.py": "DDTree-inkling-greedy-batch/inkling_ddtree_runtime.py.in",
+      "patched/dflash_worker_v2.py": "DDTree-inkling-greedy-batch/patched/dflash_worker_v2.py",
+      "patched/flashattention_backend.py": "DDTree-inkling-greedy-batch/patched/flashattention_backend.py.in",
+      "patched/inkling2_attn_prologue.py": "DDTree-inkling-greedy-batch/patched/inkling2_attn_prologue.py",
+      "patched/inkling2_sconv.py": "DDTree-inkling-greedy-batch/patched/inkling2_sconv.py",
+      "tree.cu": "DDTree-ouro14-greedy-batch/tree.cu"
+    }
+  },
+  "DDTree/inkling/0/four": {
+    "base": "DDTree/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "inkling_ddtree_runtime.py": "DDTree-inkling-greedy-four/inkling_ddtree_runtime.py",
+      "patched/flashattention_backend.py": "DDTree-inkling-greedy-four/patched/flashattention_backend.py",
+      "sglang_recurrent/server/baseline_scheduler.py": "DFlash-inkling-greedy-four/sglang_recurrent/server/baseline_scheduler.py"
+    }
+  },
+  "DDTree/inkling/1/single": {
+    "base": "DDTree/inkling/0/single",
+    "remove": [],
+    "files": {
+      "inkling_ddtree_runtime.py": "DDTree-inkling-sampling-single/inkling_ddtree_runtime.py",
+      "patched/dflash_worker_v2.py": "DDTree-inkling-sampling-single/patched/dflash_worker_v2.py"
+    }
+  },
+  "DDTree/inkling/1/batch": {
+    "base": "DDTree/inkling/0/batch",
+    "remove": [],
+    "files": {
+      "inkling_ddtree_runtime.py": "DDTree-inkling-sampling-batch/inkling_ddtree_runtime.py.in",
+      "patched/dflash_worker_v2.py": "DDTree-inkling-sampling-batch/patched/dflash_worker_v2.py"
+    }
+  },
+  "DDTree/inkling/1/four": {
+    "base": "DDTree/inkling/0/four",
+    "remove": [],
+    "files": {
+      "inkling_ddtree_runtime.py": "DDTree-inkling-sampling-four/inkling_ddtree_runtime.py",
+      "patched/dflash_worker_v2.py": "DDTree-inkling-sampling-batch/patched/dflash_worker_v2.py"
+    }
+  },
+  "LoopAhead/ouro14/0/single": {
+    "base": "LoopSpec/ouro14/1/batch",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/graph_ops.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/loopspec/graph_ops.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/request.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/server/loopspec_runner.py"
+    }
+  },
+  "LoopAhead/ouro14/0/batch": {
+    "base": "LoopAhead/ouro14/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopSpec-ouro14-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopAhead-ouro14-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopAhead/inkling/0/single": {
+    "base": "LoopSpec/inkling/1/role",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopAhead-inkling-greedy-single/sglang_recurrent/loopspec/cuda_graph.py",
+      "sglang_recurrent/loopspec/graph_ops.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/loopspec/graph_ops.py",
+      "sglang_recurrent/loopspec/metadata.py": "LoopAhead-inkling-greedy-single/sglang_recurrent/loopspec/metadata.py",
+      "sglang_recurrent/loopspec/request.py": "LoopAhead-inkling-greedy-single/sglang_recurrent/loopspec/request.py",
+      "sglang_recurrent/modeling/inkling_model.py": "LoopAhead-inkling-greedy-single/sglang_recurrent/modeling/inkling_model.py",
+      "sglang_recurrent/server/cb_multi.py": "LoopAhead-ouro14-greedy-single/sglang_recurrent/server/cb_multi.py",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopAhead-inkling-greedy-single/sglang_recurrent/server/loopspec_runner.py"
+    }
+  },
+  "LoopAhead/inkling/0/batch": {
+    "base": "LoopAhead/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopAhead-inkling-greedy-batch/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopAhead-inkling-greedy-batch/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  },
+  "LoopAhead/inkling/0/wide": {
+    "base": "LoopAhead/inkling/0/single",
+    "remove": [],
+    "files": {
+      "sglang_recurrent/loopspec/cuda_graph.py": "LoopAhead-inkling-greedy-wide/sglang_recurrent/loopspec/cuda_graph.py.in",
+      "sglang_recurrent/server/loopspec_runner.py": "LoopAhead-inkling-greedy-wide/sglang_recurrent/server/loopspec_runner.py.in"
+    }
+  }
+}

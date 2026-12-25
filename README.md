@@ -13,7 +13,7 @@
 
 <br>
 
-**LoopedSpec-Bench** is the PyTorch implementation of *The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers*.
+This is the PyTorch implementation for our paper *The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers*.
 
 <p align="center"><a href="#requirement">Setup</a> · <a href="#evaluation">Run the Benchmark</a> · <a href="#training">Train a Drafter</a> · <a href="#model-weight">Model Weights</a></p>
 

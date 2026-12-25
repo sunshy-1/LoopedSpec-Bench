@@ -80,11 +80,13 @@ Place the [model weights](#model-weight) in `code/models/` and the tokenized pro
 - **Model keys** are `ouro14`, `ouro26` and `inkling`.
 - **Dataset names** are `GSM8K`, `MATH-500`, `HumanEval+` and `MBPP+`.
 
-Run the full benchmark in the evaluation environment.
+Run the benchmark in the evaluation environment.
 
 ```bash
 bash code/run.sh
 ```
+
+LoopAhead on Inkling 2 Mini is optional. The default run skips this combination if its local weights are absent. An explicit `--methods LoopAhead` request requires the weights for every selected target.
 
 Open `code/outputs/evaluation/<run>/tables.html` to view both tables. The same directory contains two CSV files.
 
@@ -118,17 +120,17 @@ Download each target at the linked revision. Use the folder names below under `c
 | `Ouro-1.4B` | Target | [Hugging Face](https://huggingface.co/ByteDance/Ouro-1.4B/tree/574fa66cb8bf5abdc979642d01cf2b79b16bfab1) |
 | `Ouro-2.6B` | Target | [Hugging Face](https://huggingface.co/ByteDance/Ouro-2.6B/tree/1ed04250da1a9936042725d302e81c8fa2ab5abd) |
 | `Inkling-2-Mini` | Target | [Hugging Face](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/ed40e7da625f594fc9c4990f5f66be24873c22d7) |
-| `Ouro-1.4B-DFlash` | DFlash and DDTree draft | Pending release |
-| `Ouro-2.6B-DFlash` | DFlash and DDTree draft | Pending release |
-| `Inkling-2-Mini-DFlash` | DFlash and DDTree draft | Pending release |
-| `Ouro-1.4B-DSpark` | DSpark draft | Pending release |
-| `Ouro-2.6B-DSpark` | DSpark draft | Pending release |
-| `Inkling-2-Mini/mtp.safetensors` | DSpark draft | [Included with Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/ed40e7da625f594fc9c4990f5f66be24873c22d7) |
+| `Ouro-1.4B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DFlash) |
+| `Ouro-2.6B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DFlash) |
+| `Inkling-2-Mini-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Inkling-2-Mini-DFlash) |
+| `Ouro-1.4B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DSpark) |
+| `Ouro-2.6B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DSpark) |
+| `Inkling-2-Mini/mtp.safetensors` | DSpark draft | Included with the target model |
 | `Ouro-1.4B-LoopAhead` | LoopAhead draft | [Official head](https://github.com/zixuan264/LoopAhead/tree/562719e77e944e9e3df2365a98dcd54c3b8cf51c/assets/heads/ouro_1p4b) |
 | `Ouro-2.6B-LoopAhead` | LoopAhead draft | [Official head](https://github.com/zixuan264/LoopAhead/tree/562719e77e944e9e3df2365a98dcd54c3b8cf51c/assets/heads/ouro_2p6b) |
-| `Inkling-2-Mini-LoopAhead` | LoopAhead draft | Pending release |
+| `Inkling-2-Mini-LoopAhead` | LoopAhead draft | Local weights only |
 
-The planned Hugging Face repository is `sunshy-1/LoopedSpec-Bench`. DFlash and DSpark drafts use `config.json` and `model.safetensors`. DDTree shares the DFlash weights for its target. Each LoopAhead head uses `final.pt` and `vocabulary.json`.
+The [Hugging Face repository](https://huggingface.co/sunshy-1/LoopedSpec-Bench) contains a DFlash draft for each of the three targets and a DSpark draft for each Ouro model. Each folder contains `config.json` and `model.safetensors`. DDTree shares the DFlash weights for its target. Each LoopAhead head uses `final.pt` and `vocabulary.json`.
 
 ## Acknowledgment of Open-Source Code Contributions
 

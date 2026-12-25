@@ -16,7 +16,7 @@ def arguments():
     parser.add_argument("--mode", choices=["single", "continuous", "both"], default="both")
     parser.add_argument("--models", choices=MODELS, nargs="+", default=list(MODELS))
     parser.add_argument("--tasks", choices=TASKS, nargs="+", default=TASKS)
-    parser.add_argument("--methods", choices=METHODS, nargs="+", default=METHODS)
+    parser.add_argument("--methods", choices=METHODS, nargs="+")
     parser.add_argument("--temperature", type=int, nargs="+", choices=[0, 1], default=[0, 1])
     parser.add_argument("--batches", type=int, nargs="+", choices=BATCHES)
     args = parser.parse_args()
@@ -24,17 +24,28 @@ def arguments():
     args.batches = sorted(set(args.batches or allowed))
     if not set(args.batches) <= set(allowed):
         parser.error("Inconsistent mode and batch sizes")
-    args.methods = list(dict.fromkeys(["AR", *args.methods]))
     args.tasks = list(dict.fromkeys(args.tasks))
     args.models = list(dict.fromkeys(args.models))
     args.temperature = sorted(set(args.temperature))
+    methods = list(dict.fromkeys(["AR", *(args.methods or METHODS)]))
+    args.methods_by_model = {key: methods.copy() for key in args.models}
+    if args.methods is None:
+        for key in args.models:
+            for method, draft in MODELS[key]["drafts"].items():
+                if draft["source"] != "local":
+                    continue
+                path = local(draft["path"])
+                if not any((path / name).exists() for name in draft["files"]):
+                    args.methods_by_model[key].remove(method)
+                    print(f"Skipping {method} on {MODELS[key]['name']}: "
+                          f"optional weights missing in code/{draft['path']}/", file=sys.stderr)
     return args
 
 
 def validate_inputs(args):
     missing = set()
     for key in args.models:
-        for method in args.methods:
+        for method in args.methods_by_model[key]:
             missing.update(check_model(key, method))
         for task in args.tasks:
             name = f"data/eval/{key}/{task}.jsonl"
@@ -51,11 +62,10 @@ def benchmark(args, root):
     print("Output folder", root.relative_to(ROOT.parent), flush=True)
     tables = {1: [], 2: []}
     total = (
-        len(args.models)
+        sum(len(methods) for methods in args.methods_by_model.values())
         * len(args.tasks)
         * len(args.batches)
         * len(args.temperature)
-        * len(args.methods)
     )
     completed = 0
     for batch in args.batches:
@@ -67,7 +77,7 @@ def benchmark(args, root):
                 for task in args.tasks:
                     rows = list(prompts(key, task))
                     group = measurements[task] = {}
-                    for method in args.methods:
+                    for method in args.methods_by_model[key]:
                         print(
                             f"[{completed + 1}/{total}] {model}  {task}  B={batch}  T={temp}  {method}",
                             flush=True,

@@ -1,5 +1,5 @@
 {
-  "planned_repository": "sunshy-1/LoopedSpec-Bench",
+  "repository": "sunshy-1/LoopedSpec-Bench",
   "models": {
     "ouro14": {
       "name": "Ouro-1.4B",
@@ -24,7 +24,8 @@
             "config.json",
             "model.safetensors"
           ],
-          "folder": "Ouro-1.4B-DFlash"
+          "folder": "Ouro-1.4B-DFlash",
+          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DFlash"
         },
         "DSpark": {
           "path": "models/Ouro-1.4B-DSpark",
@@ -33,7 +34,8 @@
             "config.json",
             "model.safetensors"
           ],
-          "folder": "Ouro-1.4B-DSpark"
+          "folder": "Ouro-1.4B-DSpark",
+          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DSpark"
         },
         "LoopAhead": {
           "path": "models/Ouro-1.4B-LoopAhead",
@@ -69,7 +71,8 @@
             "config.json",
             "model.safetensors"
           ],
-          "folder": "Ouro-2.6B-DFlash"
+          "folder": "Ouro-2.6B-DFlash",
+          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DFlash"
         },
         "DSpark": {
           "path": "models/Ouro-2.6B-DSpark",
@@ -78,7 +81,8 @@
             "config.json",
             "model.safetensors"
           ],
-          "folder": "Ouro-2.6B-DSpark"
+          "folder": "Ouro-2.6B-DSpark",
+          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DSpark"
         },
         "LoopAhead": {
           "path": "models/Ouro-2.6B-LoopAhead",
@@ -114,7 +118,8 @@
             "config.json",
             "model.safetensors"
           ],
-          "folder": "Inkling-2-Mini-DFlash"
+          "folder": "Inkling-2-Mini-DFlash",
+          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Inkling-2-Mini-DFlash"
         },
         "DSpark": {
           "path": "models/Inkling-2-Mini",
@@ -125,12 +130,11 @@
         },
         "LoopAhead": {
           "path": "models/Inkling-2-Mini-LoopAhead",
-          "source": "trained",
+          "source": "local",
           "files": [
             "final.pt",
             "vocabulary.json"
-          ],
-          "folder": "Inkling-2-Mini-LoopAhead"
+          ]
         }
       }
     }

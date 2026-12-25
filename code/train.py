@@ -37,7 +37,7 @@ def main():
             if not local(path).is_file():
                 missing.add(path)
     if missing:
-        raise SystemExit("Missing local inputs\n" + "\n".join(sorted(missing)))
+        raise SystemExit("Missing local inputs under code/\n" + "\n".join(sorted(missing)))
     root = Path("outputs/training") / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     jobspecs = []
     for key, m in jobs:

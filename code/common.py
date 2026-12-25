@@ -26,7 +26,7 @@ BATCHES = (1, 4, 8, 16, 32)
 def local(name):
     path = Path(name)
     if path.is_absolute() or ".." in path.parts or not (ROOT / path).resolve().is_relative_to(ROOT):
-        raise ValueError(f"Expected a repository-relative path, got {name!r}")
+        raise ValueError(f"Expected a path relative to code/, got {name!r}")
     return ROOT / path
 
 

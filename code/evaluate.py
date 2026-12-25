@@ -43,12 +43,12 @@ def validate_inputs(args):
             elif sum(1 for _ in prompts(key, task)) < max(args.batches):
                 raise SystemExit(f"Insufficient prompts in {name} for batch size {max(args.batches)}")
     if missing:
-        raise SystemExit("Missing local inputs\n" + "\n".join(sorted(missing)))
+        raise SystemExit("Missing local inputs under code/\n" + "\n".join(sorted(missing)))
 
 
 def benchmark(args, root):
     root.mkdir(parents=True, exist_ok=False)
-    print("Output folder", root.relative_to(ROOT), flush=True)
+    print("Output folder", root.relative_to(ROOT.parent), flush=True)
     tables = {1: [], 2: []}
     total = (
         len(args.models)
@@ -86,8 +86,8 @@ def benchmark(args, root):
                         completed += 1
                 tables[number].extend(make_rows(model, batch, temp, measurements))
                 write_tables(root, args.tasks, tables, number, completed, total)
-        print("Updated", (root / f"table{number}.csv").relative_to(ROOT), flush=True)
-    print("Open", (root / "tables.html").relative_to(ROOT))
+        print("Updated", (root / f"table{number}.csv").relative_to(ROOT.parent), flush=True)
+    print("Open", (root / "tables.html").relative_to(ROOT.parent))
 
 
 def main():

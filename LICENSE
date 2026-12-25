@@ -1,0 +1,12 @@
+LoopedSpec-Bench
+
+No project-wide license has been specified for the original code in this
+repository. Third-party components retain their respective licenses.
+
+See code/THIRD_PARTY.md for attribution and the scope of each license.
+
+CopyLoop     code/licenses/CopyLoop.LICENSE
+             code/licenses/CopyLoop.NOTICE.md
+SGLang       code/licenses/SGLang.LICENSE
+LoopAhead    code/evaluation/loopahead/LICENSE
+DDTree       code/evaluation/runtime/DDTree.LICENSE

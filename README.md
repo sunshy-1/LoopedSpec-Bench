@@ -5,7 +5,7 @@
   </picture>
   <br>
   <a href="https://github.com/sunshy-1/LoopedSpec-Bench/releases"><img src="fig/badges/version.svg" alt="version"/></a>
-  <a href="THIRD_PARTY.md"><img src="fig/badges/license.svg" alt="license"/></a>
+  <a href="LICENSE"><img src="fig/badges/license.svg" alt="license"/></a>
   <a href="https://arxiv.org/search/?query=The+Generalist+Edge%3A+Revisiting+Speculative+Decoding+for+Looped+Transformers&amp;searchtype=title"><img src="fig/badges/preprint.svg" alt="Preprint'26"/></a>
   <a href="https://pytorch.org/"><img src="fig/badges/pytorch.svg" alt="PyTorch"/></a>
   <a href="https://github.com/sunshy-1/LoopedSpec-Bench/stargazers"><img src="https://img.shields.io/github/stars/sunshy-1/LoopedSpec-Bench?style=social" alt="stars"/></a>
@@ -32,46 +32,50 @@ LoopedSpec-Bench evaluates nine speculative decoding methods against autoregress
 
 ## Requirement
 
-Use Linux and Python 3.11 or 3.12. From the repository root, set up the environment for the command you want to run.
+Use Linux and Python 3.11 or 3.12. Run the commands below from the repository root. Both scripts load models and data from `code/` and save results in `code/outputs/`.
 
 **Evaluation** requires a compatible CUDA toolchain, `nvcc` and a C++17 compiler.
 
 ```bash
 conda create -n loopedspec-eval python=3.11 -y
 conda activate loopedspec-eval
-python -m pip install -r requirements/eval.txt
+python -m pip install -r code/requirements/eval.txt
 ```
 
 > For Inkling 2 Mini and DSpark, use an SGLang build with native support for those models.
 
-**Training** uses [SpecForge](https://github.com/sgl-project/SpecForge/tree/a90289b3735055df79c91738d8a97fdd8e04665d). Place the linked revision in `vendor/SpecForge/` before installing the training dependencies.
+**Training** uses [SpecForge](https://github.com/sgl-project/SpecForge/tree/a90289b3735055df79c91738d8a97fdd8e04665d). Place the linked revision in `code/vendor/SpecForge/` before installing the training dependencies.
 
 ```bash
 conda create -n loopedspec-train python=3.11 -y
 conda activate loopedspec-train
-python -m pip install -r requirements/train.txt
+(cd code && python -m pip install -r requirements/train.txt)
 ```
 
 ## Code Structure
 
 ```text
 LoopedSpec-Bench/
-├── run.sh            # 🚀 Run here: Run the benchmark and generate both tables
-├── train.sh          # 🚀 Run here: Train and export draft models
-├── evaluation/       # Decoding methods, metrics and tables
-├── training/         # Training recipes and validation
-├── requirements/     # Environment dependencies
-├── assets.json       # Model revisions and expected filenames
-├── models/           # Local targets and drafts
-├── data/             # Tokenized evaluation and training inputs
-└── outputs/          # Tables and training runs
+├── code/
+│   ├── run.sh           # 🚀 Run here: Run the benchmark and generate both tables
+│   ├── train.sh         # 🚀 Run here: Train and export draft models
+│   ├── evaluation/      # Decoding methods, metrics and tables
+│   ├── training/        # Training recipes and validation
+│   ├── requirements/    # Environment dependencies
+│   ├── assets.json      # Model revisions and expected filenames
+│   ├── models/          # Local targets and drafts
+│   ├── data/            # Tokenized evaluation and training inputs
+│   └── outputs/         # Tables and training runs
+├── fig/                 # Project logo and framework diagram
+├── LICENSE
+└── README.md
 ```
 
 ## Run
 
 ### Evaluation
 
-Place the [model weights](#model-weight) in `models/` and the tokenized prompts in `data/eval/<key>/<dataset>.jsonl`. Use one JSON object per line with an `input_ids` array and an optional `stop` list of strings.
+Place the [model weights](#model-weight) in `code/models/` and the tokenized prompts in `code/data/eval/<key>/<dataset>.jsonl`. Use one JSON object per line with an `input_ids` array and an optional `stop` list of strings.
 
 - **Model keys** are `ouro14`, `ouro26` and `inkling`.
 - **Dataset names** are `GSM8K`, `MATH-500`, `HumanEval+` and `MBPP+`.
@@ -79,35 +83,35 @@ Place the [model weights](#model-weight) in `models/` and the tokenized prompts 
 Run the full benchmark in the evaluation environment.
 
 ```bash
-bash run.sh
+bash code/run.sh
 ```
 
-Open `outputs/evaluation/<run>/tables.html` to view both tables. The same directory contains two CSV files.
+Open `code/outputs/evaluation/<run>/tables.html` to view both tables. The same directory contains two CSV files.
 
 | File | Evaluation | Batch Size |
 | --- | --- | --- |
 | `table1.csv` | Single-request decoding | 1 |
 | `table2.csv` | Continuous batching | 4, 8, 16, 32 |
 
-Both tables report **speedup over AR** and **mean acceptance length** under greedy and sampling-based decoding. For a smaller run, use `bash run.sh --mode single` or `bash run.sh --mode continuous`.
+Both tables report **speedup over AR** and **mean acceptance length** under greedy and sampling-based decoding. For a smaller run, use `bash code/run.sh --mode single` or `bash code/run.sh --mode continuous`.
 
 ### Training
 
-Place each target's responses to Open-PerfectBlend prompts in `data/train/<key>/train.jsonl` and `data/train/<key>/validation.jsonl`. Each line contains two token arrays, `input_ids` for the prompt and `output_ids` for the response.
+Place each target's responses to Open-PerfectBlend prompts in `code/data/train/<key>/train.jsonl` and `code/data/train/<key>/validation.jsonl`. Each line contains two token arrays, `input_ids` for the prompt and `output_ids` for the response.
 
 Run the following command in the training environment.
 
 ```bash
-bash train.sh
+bash code/train.sh
 ```
 
-This trains DFlash for all three targets and DSpark for both Ouro models. To train one drafter, run `bash train.sh --models ouro14 --methods DFlash --devices 4`.
+This trains DFlash for all three targets and DSpark for both Ouro models. To train one drafter, run `bash code/train.sh --models ouro14 --methods DFlash --devices 4`.
 
-Checkpoints are saved under `outputs/training/`. The exported draft goes to `models/`, or to the run's `export/` folder if the destination already exists.
+Checkpoints are saved under `code/outputs/training/`. The exported draft goes to `code/models/`, or to the run's `export/` folder if the destination already exists.
 
 ## Model Weight
 
-Download each target at the linked revision. Use the folder names below under `models/`. [assets.json](assets.json) lists the exact files for each model.
+Download each target at the linked revision. Use the folder names below under `code/models/`. [assets.json](code/assets.json) lists the exact files for each model.
 
 | Model | Type | Source |
 | --- | --- | --- |
@@ -128,7 +132,7 @@ The planned Hugging Face repository is `sunshy-1/LoopedSpec-Bench`. DFlash and D
 
 ## Acknowledgment of Open-Source Code Contributions
 
-We thank the authors of [LoopSpec](https://github.com/kaist-flexml-lab/loopspec), [CopyLoop](https://github.com/dualverse-ai/copyloop), [LoopAhead](https://github.com/zixuan264/LoopAhead), [DDTree](https://github.com/liranringel/ddtree), [SGLang](https://github.com/sgl-project/sglang) and [SpecForge](https://github.com/sgl-project/SpecForge) for sharing their code. See [third-party notices](THIRD_PARTY.md) for details.
+We thank the authors of [LoopSpec](https://github.com/kaist-flexml-lab/loopspec), [CopyLoop](https://github.com/dualverse-ai/copyloop), [LoopAhead](https://github.com/zixuan264/LoopAhead), [DDTree](https://github.com/liranringel/ddtree), [SGLang](https://github.com/sgl-project/sglang) and [SpecForge](https://github.com/sgl-project/SpecForge) for sharing their code. See [third-party notices](code/THIRD_PARTY.md) for details.
 
 You are welcome to cite our paper.
 

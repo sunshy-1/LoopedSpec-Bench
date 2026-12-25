@@ -86,7 +86,7 @@ Run the benchmark in the evaluation environment.
 bash code/run.sh
 ```
 
-LoopAhead on Inkling 2 Mini is optional. The default run skips this combination if its local weights are absent. An explicit `--methods LoopAhead` request requires the weights for every selected target.
+The default run skips LoopAhead on Inkling 2 Mini if its [head and vocabulary](https://huggingface.co/sunshy-1/Inkling-2-Mini-LoopAhead) are missing. With `--methods LoopAhead`, both files are required for each selected target.
 
 Open `code/outputs/evaluation/<run>/tables.html` to view both tables. The same directory contains two CSV files.
 
@@ -113,24 +113,30 @@ Checkpoints are saved under `code/outputs/training/`. The exported draft goes to
 
 ## Model Weight
 
-Download each target at the linked revision. Use the folder names below under `code/models/`. [assets.json](code/assets.json) lists the exact files for each model.
+Browse the six draft models in the [LoopedSpec-Bench collection](https://huggingface.co/collections/sunshy-1/loopedspec-bench). Download the targets at the linked revisions and use the folder names below under `code/models/`. [assets.json](code/assets.json) lists the required files.
 
 | Model | Type | Source |
 | --- | --- | --- |
 | `Ouro-1.4B` | Target | [Hugging Face](https://huggingface.co/ByteDance/Ouro-1.4B/tree/574fa66cb8bf5abdc979642d01cf2b79b16bfab1) |
 | `Ouro-2.6B` | Target | [Hugging Face](https://huggingface.co/ByteDance/Ouro-2.6B/tree/1ed04250da1a9936042725d302e81c8fa2ab5abd) |
 | `Inkling-2-Mini` | Target | [Hugging Face](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/ed40e7da625f594fc9c4990f5f66be24873c22d7) |
-| `Ouro-1.4B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DFlash) |
-| `Ouro-2.6B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DFlash) |
-| `Inkling-2-Mini-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Inkling-2-Mini-DFlash) |
-| `Ouro-1.4B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DSpark) |
-| `Ouro-2.6B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DSpark) |
+| `Ouro-1.4B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/Ouro-1.4B-DFlash) |
+| `Ouro-2.6B-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/Ouro-2.6B-DFlash) |
+| `Inkling-2-Mini-DFlash` | DFlash and DDTree draft | [Hugging Face](https://huggingface.co/sunshy-1/Inkling-2-Mini-DFlash) |
+| `Ouro-1.4B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/Ouro-1.4B-DSpark) |
+| `Ouro-2.6B-DSpark` | DSpark draft | [Hugging Face](https://huggingface.co/sunshy-1/Ouro-2.6B-DSpark) |
 | `Inkling-2-Mini/mtp.safetensors` | DSpark draft | Included with the target model |
 | `Ouro-1.4B-LoopAhead` | LoopAhead draft | [Official head](https://github.com/zixuan264/LoopAhead/tree/562719e77e944e9e3df2365a98dcd54c3b8cf51c/assets/heads/ouro_1p4b) |
 | `Ouro-2.6B-LoopAhead` | LoopAhead draft | [Official head](https://github.com/zixuan264/LoopAhead/tree/562719e77e944e9e3df2365a98dcd54c3b8cf51c/assets/heads/ouro_2p6b) |
-| `Inkling-2-Mini-LoopAhead` | LoopAhead draft | Local weights only |
+| `Inkling-2-Mini-LoopAhead` | LoopAhead draft | [Hugging Face](https://huggingface.co/sunshy-1/Inkling-2-Mini-LoopAhead) |
 
-The [Hugging Face repository](https://huggingface.co/sunshy-1/LoopedSpec-Bench) contains a DFlash draft for each of the three targets and a DSpark draft for each Ouro model. Each folder contains `config.json` and `model.safetensors`. DDTree shares the DFlash weights for its target. Each LoopAhead head uses `final.pt` and `vocabulary.json`.
+Each model in the collection can be downloaded directly to its evaluation folder. For example, run this command from the repository root with the Hugging Face CLI installed.
+
+```bash
+hf download sunshy-1/Inkling-2-Mini-LoopAhead --local-dir code/models/Inkling-2-Mini-LoopAhead
+```
+
+DDTree uses the DFlash weights for its target. The [combined repository](https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main) also hosts the original DFlash and DSpark folders.
 
 ## Acknowledgment of Open-Source Code Contributions
 

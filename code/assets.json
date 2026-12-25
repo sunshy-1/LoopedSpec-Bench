@@ -1,5 +1,6 @@
 {
   "repository": "sunshy-1/LoopedSpec-Bench",
+  "collection": "https://huggingface.co/collections/sunshy-1/loopedspec-bench",
   "models": {
     "ouro14": {
       "name": "Ouro-1.4B",
@@ -25,7 +26,8 @@
             "model.safetensors"
           ],
           "folder": "Ouro-1.4B-DFlash",
-          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DFlash"
+          "url": "https://huggingface.co/sunshy-1/Ouro-1.4B-DFlash",
+          "repo": "sunshy-1/Ouro-1.4B-DFlash"
         },
         "DSpark": {
           "path": "models/Ouro-1.4B-DSpark",
@@ -35,7 +37,8 @@
             "model.safetensors"
           ],
           "folder": "Ouro-1.4B-DSpark",
-          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-1.4B-DSpark"
+          "url": "https://huggingface.co/sunshy-1/Ouro-1.4B-DSpark",
+          "repo": "sunshy-1/Ouro-1.4B-DSpark"
         },
         "LoopAhead": {
           "path": "models/Ouro-1.4B-LoopAhead",
@@ -72,7 +75,8 @@
             "model.safetensors"
           ],
           "folder": "Ouro-2.6B-DFlash",
-          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DFlash"
+          "url": "https://huggingface.co/sunshy-1/Ouro-2.6B-DFlash",
+          "repo": "sunshy-1/Ouro-2.6B-DFlash"
         },
         "DSpark": {
           "path": "models/Ouro-2.6B-DSpark",
@@ -82,7 +86,8 @@
             "model.safetensors"
           ],
           "folder": "Ouro-2.6B-DSpark",
-          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Ouro-2.6B-DSpark"
+          "url": "https://huggingface.co/sunshy-1/Ouro-2.6B-DSpark",
+          "repo": "sunshy-1/Ouro-2.6B-DSpark"
         },
         "LoopAhead": {
           "path": "models/Ouro-2.6B-LoopAhead",
@@ -119,7 +124,8 @@
             "model.safetensors"
           ],
           "folder": "Inkling-2-Mini-DFlash",
-          "url": "https://huggingface.co/sunshy-1/LoopedSpec-Bench/tree/main/Inkling-2-Mini-DFlash"
+          "url": "https://huggingface.co/sunshy-1/Inkling-2-Mini-DFlash",
+          "repo": "sunshy-1/Inkling-2-Mini-DFlash"
         },
         "DSpark": {
           "path": "models/Inkling-2-Mini",
@@ -130,11 +136,14 @@
         },
         "LoopAhead": {
           "path": "models/Inkling-2-Mini-LoopAhead",
-          "source": "local",
+          "source": "trained",
           "files": [
             "final.pt",
             "vocabulary.json"
-          ]
+          ],
+          "optional": true,
+          "repo": "sunshy-1/Inkling-2-Mini-LoopAhead",
+          "url": "https://huggingface.co/sunshy-1/Inkling-2-Mini-LoopAhead"
         }
       }
     }

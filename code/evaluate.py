@@ -32,7 +32,7 @@ def arguments():
     if args.methods is None:
         for key in args.models:
             for method, draft in MODELS[key]["drafts"].items():
-                if draft["source"] != "local":
+                if not draft.get("optional", False):
                     continue
                 path = local(draft["path"])
                 if not any((path / name).exists() for name in draft["files"]):
